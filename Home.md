@@ -8,7 +8,7 @@ The Hyperaudio GitHub organisation contains a series of open source repositories
 It contains all the code we use to make the [Hyperaud.io](https://hyperaud.io)
 ) Web Application - a working prototype. Additionally it is home to standalone libraries such as [Hyperaudio-Lite](https://github.com/hyperaudio/hyperaudio-lite) - an Interactive Transcript viewer.
 
-All public code is this repo is [MIT Licensed](https://github.com/hyperaudio/README/blob/master/MIT-licence.md)
+All public code in this repo is [MIT Licensed](https://github.com/hyperaudio/README/blob/master/MIT-licence.md)
 
 The Hyperaudio project (formerly Hyperaudio Inc.) hereby states that it intends to be bound by the [Mozilla Open Software Patent License Agreement for Mozilla, version 1](https://www.mozilla.org/en-US/about/patents/license/) as of 21/02/2016 
 
