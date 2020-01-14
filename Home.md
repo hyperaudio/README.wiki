@@ -6,7 +6,7 @@
 The Hyperaudio GitHub organisation contains a series of open source repositories that can be used to build thigs that make media easy to navigate, share and remix audiovisual media.
 
 It contains all the code we use to make the [Hyperaud.io](https://hyperaud.io)
-) Web Application - a working prototype. Additionally it is home to standalone libraries such as [Hyperaudio-Lite](https://github.com/hyperaudio/hyperaudio-lite) - an Interactive Transcript viewer.
+ Web Application - a working prototype. Additionally it is home to standalone libraries such as [Hyperaudio-Lite](https://github.com/hyperaudio/hyperaudio-lite) - an Interactive Transcript viewer.
 
 All public code in this repo is [MIT Licensed](https://github.com/hyperaudio/README/blob/master/MIT-licence.md)
 
