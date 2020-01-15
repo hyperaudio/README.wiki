@@ -21,7 +21,7 @@ Hyperaudio is made up from a number of loosely couple modules:
 
 ![Hyperaudio ecosystem](http://hyperaud.io/assets/images/inserts/hyperaudio-diagram@2x.png)
 
-Loosely coupled because each module can be used independently, we link stuff together through our API and iFrames to create the [Hyperaud.io](https://hyperaud.io) service.
+Loosely coupled because *each of the above modules can be used independently*, we link stuff together through our API and iFrames to create the [Hyperaud.io](https://hyperaud.io) service.
 
 Everything the Hyperaudio Team create is open source, most code resides under the Hyperaudio GitHub account, although some of code for tools can be found under the organisations with whom we have developed them in collaboration.
 
