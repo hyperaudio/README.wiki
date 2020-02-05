@@ -1,1 +1,1 @@
-[Terms of Service](https://hyperaud.io/terms-of-service/) | [License](https://hyperaud.io/licensing/) | [CLA](https://hyperaud.io/cla/) | [Code of Conduct](https://hyperaud.io/cla/)
+[Terms of Service](https://hyperaud.io/terms-of-service/) | [License](https://hyperaud.io/licensing/) | [CLA](https://hyperaud.io/cla/) | [Code of Conduct](https://hyperaud.io/cla/) | [Want to translate this page? Get in touch!](mailto:hello@hyperaud.io)
