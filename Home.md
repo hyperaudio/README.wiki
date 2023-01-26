@@ -11,6 +11,9 @@ The Hyperaudio GitHub organisation contains a series of open source repositories
 
 Our new website [hyper.audio](https://hyper.audio) – a foundation for a number of possible projects. Our first [Hyperaudio for Conferences](https://hyper.audio/conferences) is used in collaboration with Mozilla Foundation to create [mozfest.hyper.audio](https://mozfest.hyper.audio) in 2022 and 2023.
 
+<img width="1257" alt="an early version of the new Hyperaudio Remixer" src="https://user-images.githubusercontent.com/208756/214833891-c43556fe-2f30-4c50-adec-46cbcdbee350.png">
+
+
 Other projects that have used the Hyperaudio for Conferences platform include [No Minor Futures](https://nmf.hyper.audio)
 
 The code for these projects can be found at [github.com/hyperaudio/hyperaudio](https://github.com/hyperaudio/hyperaudio)
