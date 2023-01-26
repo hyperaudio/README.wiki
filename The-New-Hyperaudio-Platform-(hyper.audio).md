@@ -1,7 +1,7 @@
 The Next Step
 ==========================================
 
-Almost exactly 10 years after the first Hyperaudio projects were created, work began on the new Hyperaudio platform in 2021. The first users of this platform was the Mozilla Foundation for MozFest 2022
+Almost exactly 10 years after the first Hyperaudio projects were created, work began on the new Hyperaudio platform in 2021. The first users of this platform was the Mozilla Foundation for MozFest 2022.
 
 [<img width="1271" alt="Hyperaudio for Conferences Front Page" src="https://user-images.githubusercontent.com/208756/214836019-dd718a4c-c44a-4c32-8249-11f81d5d1e53.png">](https://hyper.audio/conferences)
 
