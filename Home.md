@@ -15,6 +15,25 @@ Our new website [hyper.audio](https://hyper.audio) – a foundation for a numbe
 The code for these projects can be found at [github.com/hyperaudio/hyperaudio](https://github.com/hyperaudio/hyperaudio)
 
 [Read more...](https://github.com/hyperaudio/README/wiki/The-New-Hyperaudio-Platform-(hyper.audio))
+[Go to Repo](https://github.com/hyperaudio/hyperaudio)
+
+## Hyperaudio Lite
+
+Hyperaudio Lite started life in early 2014 as an open source library people could use to create interactive transcripts.
+
+[Go to Repo](https://github.com/hyperaudio/hyperaudio-lite)
+
+## Hyperaudio Lite Editor
+
+The Hyperaudio Lite Editor is built using Hyperaudio Lite and was initially developed in 2022. The editor allows you to correct machine generated transcripts and export the corrected transcript in a number of formats. As a demo we have integrated the editor with Deepgram's API to produce the initial speech-to-text generated transcript.
+
+[Go to Repo](https://github.com/hyperaudio/hyperaudio-lite-editor)
+
+## Wordpress Hyperaudio Plugin
+
+Our Wordpress plugin provides a straightforward way to include interactive transcripts and captions on a Wordpress installation.
+
+[Go to Repo](https://github.com/hyperaudio/wordpress-hyperaudio)
 
 
 ## Our Legacy Platform – hyperaud.io
