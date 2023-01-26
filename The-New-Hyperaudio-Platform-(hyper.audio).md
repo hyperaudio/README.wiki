@@ -1,4 +1,4 @@
-The New Hyperaudio Platform (hyper.audio)
+A New Start
 ==========================================
 
 Almost exactly 10 years after the first Hyperaudio projects were created, work began on the new Hyperaudio platform in 2021. The first users of this platform was the Mozilla Foundation for MozFest 2022
