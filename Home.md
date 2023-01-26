@@ -1,7 +1,7 @@
-Hyperaudio Open Source Code Repository :blossom:
+Hyperaudio Open Source Code Repository
 =====================================================
 
-## Transcript Powered Audio And Video :star2:
+## Transcript Powered Audio And Video
 
 The Hyperaudio GitHub organisation contains a series of open source repositories that can be used to build thigs that make media easy to navigate, share and remix audiovisual media.
 
