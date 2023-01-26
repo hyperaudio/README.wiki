@@ -21,6 +21,7 @@ The code for these projects can be found at [github.com/hyperaudio/hyperaudio](h
 
 Hyperaudio Lite started life in early 2014 as an open source library people could use to create interactive transcripts.
 
+[Read more...](https://github.com/hyperaudio/README/wiki/Hyperaudio-Lite)
 [Go to Repo](https://github.com/hyperaudio/hyperaudio-lite)
 
 ## Hyperaudio Lite Editor
