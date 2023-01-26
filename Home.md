@@ -14,10 +14,12 @@ Our new website [hyper.audio](https://hyper.audio) – a foundation for a numbe
 
 The code for these projects can be found at [github.com/hyperaudio/hyperaudio](https://github.com/hyperaudio/hyperaudio)
 
+[Read more...](https://github.com/hyperaudio/README/wiki/The-New-Hyperaudio-Platform-(hyper.audio))
+
 
 ## Our Legacy Platform – hyperaud.io
 
-It's been over ten years since we embarked on the Hyperaudio journey. Our working prototype [Hyperaud.io](https://hyperaud.io) is now beig retired as we move to [pastures new](https://hyper.audio).
+It's been over ten years since we embarked on the Hyperaudio journey. Our working prototype [Hyperaud.io](https://hyperaud.io) is now being retired as we move to [pastures new](https://hyper.audio).
 
 This set of repositories contains all the code we use to make the [Hyperaud.io](https://hyperaud.io)
  Web Application - a working prototype. Additionally it is home to standalone libraries such as [Hyperaudio-Lite](https://github.com/hyperaudio/hyperaudio-lite) - an Interactive Transcript viewer.
