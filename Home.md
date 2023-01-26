@@ -9,7 +9,7 @@ Hyperaudio Repositories
 
 The Hyperaudio GitHub organisation contains a series of open source repositories that can be used to build tools and applications that make media easy to navigate, share and remix audiovisual media.
 
-### Our Latest Platform – hyper.audio
+## Our Latest Platform – hyper.audio
 
 Our new website [hyper.audio](https://hyper.audio) – a foundation for a number of possible projects. Our first [Hyperaudio for Conferences](https://hyper.audio/conferences) is used in collaboration with Mozilla Foundation to create [mozfest.hyper.audio](https://mozfest.hyper.audio) in 2022 and 2023.
 
@@ -27,7 +27,7 @@ Other projects that have used the Hyperaudio for Conferences platform include [N
 The code for these projects can be found at [github.com/hyperaudio/hyperaudio](https://github.com/hyperaudio/hyperaudio)
 
 
-### Our Legacy Platform – hyperaud.io
+## Our Legacy Platform – hyperaud.io
 
 It's been over ten years since we embarked on the Hyperaudio journey. Our working prototype [Hyperaud.io](https://hyperaud.io) is now beig retired as we move to [pastures new](https://hyper.audio).
 
