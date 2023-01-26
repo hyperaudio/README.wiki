@@ -1,11 +1,26 @@
-Hyperaudio Open Source Code Repository
+
+
+Hyperaudio Repositories
 =====================================================
 
 ## Transcript Powered Audio And Video
 
-The Hyperaudio GitHub organisation contains a series of open source repositories that can be used to build thigs that make media easy to navigate, share and remix audiovisual media.
+The Hyperaudio GitHub organisation contains a series of open source repositories that can be used to build tools and applications that make media easy to navigate, share and remix audiovisual media.
 
-It contains all the code we use to make the [Hyperaud.io](https://hyperaud.io)
+### Our Latest Platform – hyper.audio
+
+Our new website [hyper.audio](https://hyper.audio) – a foundation for a number of possible projects. Our first [Hyperaudio for Conferences](https://hyper.audio/conferences) is used in collaboration with Mozilla Foundation to create [mozfest.hyper.audio](https://mozfest.hyper.audio) in 2022 and 2023.
+
+Other projects that have used the Hyperaudio for Conferences platform include [No Minor Futures](https://nmf.hyper.audio)
+
+The code for these projects can be found at [github.com/hyperaudio/hyperaudio](https://github.com/hyperaudio/hyperaudio)
+
+
+### Our Legacy Platform – hyperaud.io
+
+It's been over ten years since we embarked on the Hyperaudio journey. Our working prototype [Hyperaud.io](https://hyperaud.io) is now beig retired as we move to [pastures new](https://hyper.audio).
+
+This set of repositories contains all the code we use to make the [Hyperaud.io](https://hyperaud.io)
  Web Application - a working prototype. Additionally it is home to standalone libraries such as [Hyperaudio-Lite](https://github.com/hyperaudio/hyperaudio-lite) - an Interactive Transcript viewer.
 
 All public code in this repo is [MIT Licensed](https://github.com/hyperaudio/README/blob/master/MIT-licence.md)
