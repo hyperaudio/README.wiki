@@ -1,4 +1,6 @@
 
+![Hyperaudio Logo](https://user-images.githubusercontent.com/208756/214836808-4955f90a-2268-4715-8eaa-674b06fe3132.png)
+
 
 Hyperaudio Repositories
 =====================================================
@@ -14,6 +16,8 @@ Our new website [hyper.audio](https://hyper.audio) – a foundation for a numbe
 [<img width="1271" alt="Hyperaudio for Conferences Front Page" src="https://user-images.githubusercontent.com/208756/214836019-dd718a4c-c44a-4c32-8249-11f81d5d1e53.png">](https://hyper.audio/conferences)
 
 _The Hyperaudio for Conferences Front Page_
+
+---
 
 <img width="1257" alt="an early version of the new Hyperaudio Remixer" src="https://user-images.githubusercontent.com/208756/214833891-c43556fe-2f30-4c50-adec-46cbcdbee350.png">
 
